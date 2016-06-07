@@ -1,0 +1,32 @@
+添加 多说 或者 Disqus 第三方评论系统。当同时设置了 多说 和 Disqus 时，优先选择多说。
+
+> NexT 主题为多说提供了一套自定义的样式。
+
+## 使用多说
+
+1. 使用多说前需要先在 [多说](http://duoshuo.com/) 创建一个站点。具体步骤如下：
+
+    1. 登录后在首页选择 “我要安装”。
+    1. 创建站点，填写站点相关信息。注意，_多说域名_ 这一栏填写的即是你的 `duoshuo_shortname`。
+
+1. 编辑**站点**的 `_config.yml` _注意，不是主题的`_config.yml`文件_ ，添加 `duoshuo_shortname` 字段，设置如下
+
+    ```
+    duoshuo_shortname: your-duoshuo-shortname
+    ```
+    （注）duoshuo short name: 你的多说二级域名去掉 .duoshuo.com 部分
+
+
+***
+
+## 使用 [Disqus](https://disqus.com)
+
+编辑**站点**的 `_config.yml` ，添加 `disqus_shortname` 字段，设置如下
+
+```
+disqus_shortname: your-disqus-shortname
+```
+如需取消某个页面的评论，在md文件的front-matter中增加
+```
+comments: false
+```
